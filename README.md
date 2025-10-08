@@ -17,8 +17,8 @@ A Ruby on Rails API service that accepts a user-provided address and returns the
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/KaranYedlawar/weather-forecast-api.git
-cd weather-forecast-api
+git clone https://github.com/KaranYedlawar/forcast_api_app
+cd forcast_api_app
 ```
 
 ### 2. Install Dependencies
